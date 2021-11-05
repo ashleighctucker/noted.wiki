@@ -3,6 +3,7 @@
 * Users can't use certain features without logging in (creating notes, notebooks)
 * Logged in users directed to their notebooks 
 * Logged out users directed to home page
+* Demo user option on the login page for easy demo access
 
 
 ***
